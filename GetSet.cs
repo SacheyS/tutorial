@@ -56,12 +56,12 @@ class Movie
             Movie barbie = new Movie("Barbie", "Greta Gerwig", "PG");
             Movie random = new Movie("Random Movie", "Unknown", "dog"); // invalid rating
 
-            // ✅ Using getter
+            //  Using getter
             Console.WriteLine(avengers.title + " Rating: " + avengers.Rating);
             Console.WriteLine(barbie.title + " Rating: " + barbie.Rating);
             Console.WriteLine(random.title + " Rating: " + random.Rating);
 
-            // ✅ Using setter
+            //  Using setter
             random.Rating = "R";
             Console.WriteLine(random.title + " Updated Rating: " + random.Rating);
         }

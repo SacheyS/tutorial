@@ -29,7 +29,7 @@ namespace tutorials
             string animal = Console.ReadLine();
 
             Console.WriteLine($"One day, {name} went to {place} with a {adjective} {animal}.");
-            Console.WriteLine($"They shared a delicious plate of {food} together and had an amazing day! 💜");
+            Console.WriteLine($"They shared a delicious plate of {food} together and had an amazing day!");
         }
     }
 
